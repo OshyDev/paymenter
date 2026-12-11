@@ -2,11 +2,11 @@
 
 The bash file, might bew in a Linux server **Linux/Ubuntu & CentOS** - Windows can't run this.
 
-##How to run.
+#How to run.
 
 Then you download the setup-paymenter.sh, put it in a sftp, put the files in a random foler, then open ssh/console at the server, and type ``bash setup-paymenter.sh`` and the paymenter would going to install.
 
-##What is Paymenter?
+#What is Paymenter?
 
 - Paymenter is a open-source billing system, to webshops like hosting, files and codes by and a license-key. You can use Stripe some as a Gateaway.
 - You are creating a database, then use ur mail, type ur first- lastname etc "Firstname: John" lastname: Doe.
